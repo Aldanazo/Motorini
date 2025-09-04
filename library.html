@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Librería de Motores</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    button {
+      padding: 15px 30px;
+      margin: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      background-color: #007bff;
+      color: white;
+      transition: background-color 0.3s;
+    }
+    #new { background-color: green; }
+    #new:hover { background-color: darkgreen; }
+    #edit { background-color: #007bff; }
+    #edit:hover { background-color: #0056b3; }
+    #delete { background-color: crimson; }
+    #delete:hover { background-color: darkred; }
+    #back {
+      border-radius: 50%;
+      width: 80px;
+      height: 80px;
+      font-size: 16px;
+      background-color: gray;
+    }
+    #back:hover {
+      background-color: darkgray;
+    }
+  </style>
+</head>
+<body>
+  <h1>Librería de Motores</h1>
+  <button id="new">Nuevo motor</button>
+  <button id="edit">Editar motor</button>
+  <button id="delete">Eliminar motor</button>
+  <button id="back">Volver</button>
+
+  <script>
+    const backBtn = document.getElementById('back');
+    backBtn.addEventListener('click', () => {
+      window.electronAPI.backToMain();
+    });
+  </script>
+</body>
+</html>
